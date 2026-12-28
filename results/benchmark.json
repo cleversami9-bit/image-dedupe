@@ -1,0 +1,2163 @@
+{
+  "corpus": {
+    "originals": 500,
+    "transformed": 5000,
+    "distractors": 4000,
+    "transformations": [
+      "resize50",
+      "jpeg25",
+      "crop10",
+      "rotate4",
+      "bright25",
+      "contrast70",
+      "blur",
+      "watermark",
+      "rescale800",
+      "colourcast"
+    ]
+  },
+  "families": {
+    "ahash": {
+      "threshold": 5,
+      "tuning_f1": 0.7606,
+      "held_out": {
+        "precision": 0.7392,
+        "recall": 0.7486,
+        "f1": 0.7438,
+        "predicted_pairs": 25318
+      },
+      "nearest_accuracy": 0.9644,
+      "per_transformation": {
+        "resize50": {
+          "recall": 0.996,
+          "nearest": 1.0
+        },
+        "jpeg25": {
+          "recall": 0.996,
+          "nearest": 0.996
+        },
+        "crop10": {
+          "recall": 0.132,
+          "nearest": 0.676
+        },
+        "rotate4": {
+          "recall": 0.548,
+          "nearest": 0.98
+        },
+        "bright25": {
+          "recall": 0.976,
+          "nearest": 0.996
+        },
+        "contrast70": {
+          "recall": 0.996,
+          "nearest": 0.996
+        },
+        "blur": {
+          "recall": 0.996,
+          "nearest": 1.0
+        },
+        "watermark": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "rescale800": {
+          "recall": 0.996,
+          "nearest": 1.0
+        },
+        "colourcast": {
+          "recall": 0.996,
+          "nearest": 1.0
+        }
+      },
+      "curve_held_out": [
+        {
+          "threshold": 0,
+          "precision": 0.8153,
+          "recall": 0.4424,
+          "f1": 0.5736,
+          "predicted_pairs": 13566
+        },
+        {
+          "threshold": 1,
+          "precision": 0.8498,
+          "recall": 0.5739,
+          "f1": 0.6851,
+          "predicted_pairs": 16883
+        },
+        {
+          "threshold": 2,
+          "precision": 0.8574,
+          "recall": 0.6373,
+          "f1": 0.7311,
+          "predicted_pairs": 18584
+        },
+        {
+          "threshold": 3,
+          "precision": 0.8489,
+          "recall": 0.6737,
+          "f1": 0.7512,
+          "predicted_pairs": 19841
+        },
+        {
+          "threshold": 4,
+          "precision": 0.8197,
+          "recall": 0.717,
+          "f1": 0.7649,
+          "predicted_pairs": 21869
+        },
+        {
+          "threshold": 5,
+          "precision": 0.7392,
+          "recall": 0.7486,
+          "f1": 0.7438,
+          "predicted_pairs": 25318
+        },
+        {
+          "threshold": 6,
+          "precision": 0.6378,
+          "recall": 0.7774,
+          "f1": 0.7007,
+          "predicted_pairs": 30475
+        },
+        {
+          "threshold": 7,
+          "precision": 0.5307,
+          "recall": 0.8065,
+          "f1": 0.6401,
+          "predicted_pairs": 37992
+        },
+        {
+          "threshold": 8,
+          "precision": 0.4304,
+          "recall": 0.8279,
+          "f1": 0.5664,
+          "predicted_pairs": 48088
+        },
+        {
+          "threshold": 9,
+          "precision": 0.3365,
+          "recall": 0.8524,
+          "f1": 0.4825,
+          "predicted_pairs": 63325
+        },
+        {
+          "threshold": 10,
+          "precision": 0.2577,
+          "recall": 0.8728,
+          "f1": 0.3979,
+          "predicted_pairs": 84691
+        },
+        {
+          "threshold": 11,
+          "precision": 0.1953,
+          "recall": 0.8924,
+          "f1": 0.3205,
+          "predicted_pairs": 114206
+        },
+        {
+          "threshold": 12,
+          "precision": 0.1468,
+          "recall": 0.9106,
+          "f1": 0.2528,
+          "predicted_pairs": 155066
+        },
+        {
+          "threshold": 13,
+          "precision": 0.1102,
+          "recall": 0.927,
+          "f1": 0.1971,
+          "predicted_pairs": 210223
+        },
+        {
+          "threshold": 14,
+          "precision": 0.0818,
+          "recall": 0.9424,
+          "f1": 0.1506,
+          "predicted_pairs": 287987
+        },
+        {
+          "threshold": 15,
+          "precision": 0.0618,
+          "recall": 0.9553,
+          "f1": 0.1161,
+          "predicted_pairs": 386311
+        },
+        {
+          "threshold": 16,
+          "precision": 0.047,
+          "recall": 0.9664,
+          "f1": 0.0896,
+          "predicted_pairs": 514026
+        },
+        {
+          "threshold": 17,
+          "precision": 0.0361,
+          "recall": 0.9733,
+          "f1": 0.0696,
+          "predicted_pairs": 674346
+        },
+        {
+          "threshold": 18,
+          "precision": 0.0279,
+          "recall": 0.979,
+          "f1": 0.0543,
+          "predicted_pairs": 876355
+        },
+        {
+          "threshold": 19,
+          "precision": 0.0219,
+          "recall": 0.983,
+          "f1": 0.0428,
+          "predicted_pairs": 1123895
+        },
+        {
+          "threshold": 20,
+          "precision": 0.0172,
+          "recall": 0.9853,
+          "f1": 0.0339,
+          "predicted_pairs": 1428982
+        },
+        {
+          "threshold": 21,
+          "precision": 0.0139,
+          "recall": 0.988,
+          "f1": 0.0273,
+          "predicted_pairs": 1783452
+        },
+        {
+          "threshold": 22,
+          "precision": 0.0113,
+          "recall": 0.9928,
+          "f1": 0.0223,
+          "predicted_pairs": 2198986
+        },
+        {
+          "threshold": 23,
+          "precision": 0.0093,
+          "recall": 0.9965,
+          "f1": 0.0184,
+          "predicted_pairs": 2679038
+        },
+        {
+          "threshold": 24,
+          "precision": 0.0077,
+          "recall": 0.9978,
+          "f1": 0.0153,
+          "predicted_pairs": 3226952
+        },
+        {
+          "threshold": 25,
+          "precision": 0.0065,
+          "recall": 0.9996,
+          "f1": 0.0129,
+          "predicted_pairs": 3843084
+        },
+        {
+          "threshold": 26,
+          "precision": 0.0055,
+          "recall": 0.9997,
+          "f1": 0.011,
+          "predicted_pairs": 4516227
+        },
+        {
+          "threshold": 27,
+          "precision": 0.0048,
+          "recall": 0.9998,
+          "f1": 0.0095,
+          "predicted_pairs": 5253977
+        },
+        {
+          "threshold": 28,
+          "precision": 0.0041,
+          "recall": 0.9998,
+          "f1": 0.0082,
+          "predicted_pairs": 6038937
+        },
+        {
+          "threshold": 29,
+          "precision": 0.0036,
+          "recall": 0.9998,
+          "f1": 0.0073,
+          "predicted_pairs": 6868936
+        },
+        {
+          "threshold": 30,
+          "precision": 0.0032,
+          "recall": 0.9998,
+          "f1": 0.0065,
+          "predicted_pairs": 7711625
+        },
+        {
+          "threshold": 31,
+          "precision": 0.0029,
+          "recall": 0.9998,
+          "f1": 0.0058,
+          "predicted_pairs": 8581114
+        },
+        {
+          "threshold": 32,
+          "precision": 0.0026,
+          "recall": 0.9998,
+          "f1": 0.0053,
+          "predicted_pairs": 9448678
+        }
+      ],
+      "curve_tuning": [
+        {
+          "threshold": 0,
+          "precision": 0.8164,
+          "recall": 0.4464,
+          "f1": 0.5772,
+          "predicted_pairs": 13668
+        },
+        {
+          "threshold": 1,
+          "precision": 0.8492,
+          "recall": 0.5751,
+          "f1": 0.6857,
+          "predicted_pairs": 16931
+        },
+        {
+          "threshold": 2,
+          "precision": 0.8526,
+          "recall": 0.6238,
+          "f1": 0.7205,
+          "predicted_pairs": 18289
+        },
+        {
+          "threshold": 3,
+          "precision": 0.8446,
+          "recall": 0.6648,
+          "f1": 0.744,
+          "predicted_pairs": 19676
+        },
+        {
+          "threshold": 4,
+          "precision": 0.8191,
+          "recall": 0.7048,
+          "f1": 0.7577,
+          "predicted_pairs": 21512
+        },
+        {
+          "threshold": 5,
+          "precision": 0.7826,
+          "recall": 0.7399,
+          "f1": 0.7606,
+          "predicted_pairs": 23638
+        },
+        {
+          "threshold": 6,
+          "precision": 0.7137,
+          "recall": 0.7693,
+          "f1": 0.7405,
+          "predicted_pairs": 26949
+        },
+        {
+          "threshold": 7,
+          "precision": 0.6317,
+          "recall": 0.7986,
+          "f1": 0.7054,
+          "predicted_pairs": 31609
+        },
+        {
+          "threshold": 8,
+          "precision": 0.5325,
+          "recall": 0.8226,
+          "f1": 0.6465,
+          "predicted_pairs": 38621
+        },
+        {
+          "threshold": 9,
+          "precision": 0.4252,
+          "recall": 0.8514,
+          "f1": 0.5671,
+          "predicted_pairs": 50061
+        },
+        {
+          "threshold": 10,
+          "precision": 0.3264,
+          "recall": 0.8736,
+          "f1": 0.4752,
+          "predicted_pairs": 66913
+        },
+        {
+          "threshold": 11,
+          "precision": 0.2482,
+          "recall": 0.8978,
+          "f1": 0.3889,
+          "predicted_pairs": 90422
+        },
+        {
+          "threshold": 12,
+          "precision": 0.1857,
+          "recall": 0.9149,
+          "f1": 0.3088,
+          "predicted_pairs": 123144
+        },
+        {
+          "threshold": 13,
+          "precision": 0.141,
+          "recall": 0.9329,
+          "f1": 0.245,
+          "predicted_pairs": 165391
+        },
+        {
+          "threshold": 14,
+          "precision": 0.1052,
+          "recall": 0.9469,
+          "f1": 0.1894,
+          "predicted_pairs": 225039
+        },
+        {
+          "threshold": 15,
+          "precision": 0.0794,
+          "recall": 0.961,
+          "f1": 0.1466,
+          "predicted_pairs": 302698
+        },
+        {
+          "threshold": 16,
+          "precision": 0.0603,
+          "recall": 0.9699,
+          "f1": 0.1135,
+          "predicted_pairs": 402086
+        },
+        {
+          "threshold": 17,
+          "precision": 0.0461,
+          "recall": 0.9772,
+          "f1": 0.088,
+          "predicted_pairs": 529919
+        },
+        {
+          "threshold": 18,
+          "precision": 0.0354,
+          "recall": 0.9834,
+          "f1": 0.0683,
+          "predicted_pairs": 694778
+        },
+        {
+          "threshold": 19,
+          "precision": 0.0274,
+          "recall": 0.9896,
+          "f1": 0.0533,
+          "predicted_pairs": 904082
+        },
+        {
+          "threshold": 20,
+          "precision": 0.0214,
+          "recall": 0.9942,
+          "f1": 0.0418,
+          "predicted_pairs": 1164043
+        },
+        {
+          "threshold": 21,
+          "precision": 0.0169,
+          "recall": 0.9962,
+          "f1": 0.0332,
+          "predicted_pairs": 1475334
+        },
+        {
+          "threshold": 22,
+          "precision": 0.0135,
+          "recall": 0.9974,
+          "f1": 0.0266,
+          "predicted_pairs": 1847109
+        },
+        {
+          "threshold": 23,
+          "precision": 0.0109,
+          "recall": 0.9976,
+          "f1": 0.0215,
+          "predicted_pairs": 2292383
+        },
+        {
+          "threshold": 24,
+          "precision": 0.0089,
+          "recall": 0.9978,
+          "f1": 0.0176,
+          "predicted_pairs": 2808881
+        },
+        {
+          "threshold": 25,
+          "precision": 0.0073,
+          "recall": 0.9985,
+          "f1": 0.0146,
+          "predicted_pairs": 3402947
+        },
+        {
+          "threshold": 26,
+          "precision": 0.0062,
+          "recall": 0.9992,
+          "f1": 0.0122,
+          "predicted_pairs": 4057359
+        },
+        {
+          "threshold": 27,
+          "precision": 0.0052,
+          "recall": 0.9997,
+          "f1": 0.0104,
+          "predicted_pairs": 4788364
+        },
+        {
+          "threshold": 28,
+          "precision": 0.0045,
+          "recall": 0.9999,
+          "f1": 0.0089,
+          "predicted_pairs": 5567285
+        },
+        {
+          "threshold": 29,
+          "precision": 0.0039,
+          "recall": 1.0,
+          "f1": 0.0078,
+          "predicted_pairs": 6396958
+        },
+        {
+          "threshold": 30,
+          "precision": 0.0034,
+          "recall": 1.0,
+          "f1": 0.0068,
+          "predicted_pairs": 7280969
+        },
+        {
+          "threshold": 31,
+          "precision": 0.0031,
+          "recall": 1.0,
+          "f1": 0.0061,
+          "predicted_pairs": 8182087
+        },
+        {
+          "threshold": 32,
+          "precision": 0.0028,
+          "recall": 1.0,
+          "f1": 0.0055,
+          "predicted_pairs": 9082801
+        }
+      ],
+      "search": {
+        "images": 6750,
+        "pairs_found": 15954,
+        "brute_force_seconds": 1.45,
+        "bk_tree_seconds": 0.33,
+        "all_pairs": 22777875,
+        "bk_tree_comparisons": 1180191
+      },
+      "seconds": 3.4
+    },
+    "dhash": {
+      "threshold": 12,
+      "tuning_f1": 0.8262,
+      "held_out": {
+        "precision": 0.8262,
+        "recall": 0.7812,
+        "f1": 0.8031,
+        "predicted_pairs": 23639
+      },
+      "nearest_accuracy": 0.9488,
+      "per_transformation": {
+        "resize50": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "jpeg25": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "crop10": {
+          "recall": 0.092,
+          "nearest": 0.512
+        },
+        "rotate4": {
+          "recall": 0.764,
+          "nearest": 0.98
+        },
+        "bright25": {
+          "recall": 0.988,
+          "nearest": 0.996
+        },
+        "contrast70": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "blur": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "watermark": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "rescale800": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "colourcast": {
+          "recall": 1.0,
+          "nearest": 1.0
+        }
+      },
+      "curve_held_out": [
+        {
+          "threshold": 0,
+          "precision": 0.7328,
+          "recall": 0.2742,
+          "f1": 0.3991,
+          "predicted_pairs": 9355
+        },
+        {
+          "threshold": 1,
+          "precision": 0.8179,
+          "recall": 0.449,
+          "f1": 0.5798,
+          "predicted_pairs": 13726
+        },
+        {
+          "threshold": 2,
+          "precision": 0.843,
+          "recall": 0.5369,
+          "f1": 0.656,
+          "predicted_pairs": 15923
+        },
+        {
+          "threshold": 3,
+          "precision": 0.8538,
+          "recall": 0.5841,
+          "f1": 0.6936,
+          "predicted_pairs": 17102
+        },
+        {
+          "threshold": 4,
+          "precision": 0.8605,
+          "recall": 0.617,
+          "f1": 0.7187,
+          "predicted_pairs": 17927
+        },
+        {
+          "threshold": 5,
+          "precision": 0.8649,
+          "recall": 0.6424,
+          "f1": 0.7372,
+          "predicted_pairs": 18569
+        },
+        {
+          "threshold": 6,
+          "precision": 0.868,
+          "recall": 0.6601,
+          "f1": 0.7499,
+          "predicted_pairs": 19011
+        },
+        {
+          "threshold": 7,
+          "precision": 0.8706,
+          "recall": 0.6786,
+          "f1": 0.7627,
+          "predicted_pairs": 19487
+        },
+        {
+          "threshold": 8,
+          "precision": 0.8728,
+          "recall": 0.6992,
+          "f1": 0.7765,
+          "predicted_pairs": 20028
+        },
+        {
+          "threshold": 9,
+          "precision": 0.8732,
+          "recall": 0.7225,
+          "f1": 0.7907,
+          "predicted_pairs": 20684
+        },
+        {
+          "threshold": 10,
+          "precision": 0.8687,
+          "recall": 0.745,
+          "f1": 0.8021,
+          "predicted_pairs": 21440
+        },
+        {
+          "threshold": 11,
+          "precision": 0.8572,
+          "recall": 0.7634,
+          "f1": 0.8076,
+          "predicted_pairs": 22266
+        },
+        {
+          "threshold": 12,
+          "precision": 0.8262,
+          "recall": 0.7812,
+          "f1": 0.8031,
+          "predicted_pairs": 23639
+        },
+        {
+          "threshold": 13,
+          "precision": 0.7785,
+          "recall": 0.7988,
+          "f1": 0.7885,
+          "predicted_pairs": 25649
+        },
+        {
+          "threshold": 14,
+          "precision": 0.7145,
+          "recall": 0.8182,
+          "f1": 0.7629,
+          "predicted_pairs": 28630
+        },
+        {
+          "threshold": 15,
+          "precision": 0.6158,
+          "recall": 0.8379,
+          "f1": 0.7099,
+          "predicted_pairs": 34020
+        },
+        {
+          "threshold": 16,
+          "precision": 0.4916,
+          "recall": 0.855,
+          "f1": 0.6242,
+          "predicted_pairs": 43480
+        },
+        {
+          "threshold": 17,
+          "precision": 0.3685,
+          "recall": 0.8735,
+          "f1": 0.5183,
+          "predicted_pairs": 59265
+        },
+        {
+          "threshold": 18,
+          "precision": 0.2635,
+          "recall": 0.8904,
+          "f1": 0.4067,
+          "predicted_pairs": 84474
+        },
+        {
+          "threshold": 19,
+          "precision": 0.1791,
+          "recall": 0.909,
+          "f1": 0.2992,
+          "predicted_pairs": 126887
+        },
+        {
+          "threshold": 20,
+          "precision": 0.1182,
+          "recall": 0.9285,
+          "f1": 0.2097,
+          "predicted_pairs": 196425
+        },
+        {
+          "threshold": 21,
+          "precision": 0.0768,
+          "recall": 0.9482,
+          "f1": 0.1421,
+          "predicted_pairs": 308623
+        },
+        {
+          "threshold": 22,
+          "precision": 0.0502,
+          "recall": 0.9606,
+          "f1": 0.0955,
+          "predicted_pairs": 478124
+        },
+        {
+          "threshold": 23,
+          "precision": 0.0334,
+          "recall": 0.9733,
+          "f1": 0.0645,
+          "predicted_pairs": 729540
+        },
+        {
+          "threshold": 24,
+          "precision": 0.0225,
+          "recall": 0.9821,
+          "f1": 0.044,
+          "predicted_pairs": 1089891
+        },
+        {
+          "threshold": 25,
+          "precision": 0.0156,
+          "recall": 0.9887,
+          "f1": 0.0307,
+          "predicted_pairs": 1586884
+        },
+        {
+          "threshold": 26,
+          "precision": 0.011,
+          "recall": 0.9931,
+          "f1": 0.0218,
+          "predicted_pairs": 2248650
+        },
+        {
+          "threshold": 27,
+          "precision": 0.0081,
+          "recall": 0.996,
+          "f1": 0.016,
+          "predicted_pairs": 3085828
+        },
+        {
+          "threshold": 28,
+          "precision": 0.0061,
+          "recall": 0.9977,
+          "f1": 0.0121,
+          "predicted_pairs": 4101601
+        },
+        {
+          "threshold": 29,
+          "precision": 0.0047,
+          "recall": 0.9984,
+          "f1": 0.0094,
+          "predicted_pairs": 5287790
+        },
+        {
+          "threshold": 30,
+          "precision": 0.0038,
+          "recall": 0.9984,
+          "f1": 0.0075,
+          "predicted_pairs": 6602310
+        },
+        {
+          "threshold": 31,
+          "precision": 0.0031,
+          "recall": 0.9993,
+          "f1": 0.0062,
+          "predicted_pairs": 8002970
+        },
+        {
+          "threshold": 32,
+          "precision": 0.0027,
+          "recall": 0.9997,
+          "f1": 0.0053,
+          "predicted_pairs": 9426728
+        }
+      ],
+      "curve_tuning": [
+        {
+          "threshold": 0,
+          "precision": 0.7717,
+          "recall": 0.338,
+          "f1": 0.4701,
+          "predicted_pairs": 10950
+        },
+        {
+          "threshold": 1,
+          "precision": 0.8348,
+          "recall": 0.5054,
+          "f1": 0.6296,
+          "predicted_pairs": 15135
+        },
+        {
+          "threshold": 2,
+          "precision": 0.8519,
+          "recall": 0.5754,
+          "f1": 0.6868,
+          "predicted_pairs": 16884
+        },
+        {
+          "threshold": 3,
+          "precision": 0.8599,
+          "recall": 0.614,
+          "f1": 0.7164,
+          "predicted_pairs": 17849
+        },
+        {
+          "threshold": 4,
+          "precision": 0.8644,
+          "recall": 0.6378,
+          "f1": 0.734,
+          "predicted_pairs": 18446
+        },
+        {
+          "threshold": 5,
+          "precision": 0.8672,
+          "recall": 0.6533,
+          "f1": 0.7452,
+          "predicted_pairs": 18833
+        },
+        {
+          "threshold": 6,
+          "precision": 0.87,
+          "recall": 0.6706,
+          "f1": 0.7574,
+          "predicted_pairs": 19272
+        },
+        {
+          "threshold": 7,
+          "precision": 0.8724,
+          "recall": 0.6874,
+          "f1": 0.7689,
+          "predicted_pairs": 19698
+        },
+        {
+          "threshold": 8,
+          "precision": 0.8749,
+          "recall": 0.7069,
+          "f1": 0.782,
+          "predicted_pairs": 20199
+        },
+        {
+          "threshold": 9,
+          "precision": 0.8773,
+          "recall": 0.7249,
+          "f1": 0.7939,
+          "predicted_pairs": 20657
+        },
+        {
+          "threshold": 10,
+          "precision": 0.8793,
+          "recall": 0.7473,
+          "f1": 0.8079,
+          "predicted_pairs": 21248
+        },
+        {
+          "threshold": 11,
+          "precision": 0.8768,
+          "recall": 0.7707,
+          "f1": 0.8203,
+          "predicted_pairs": 21975
+        },
+        {
+          "threshold": 12,
+          "precision": 0.8678,
+          "recall": 0.7884,
+          "f1": 0.8262,
+          "predicted_pairs": 22713
+        },
+        {
+          "threshold": 13,
+          "precision": 0.8457,
+          "recall": 0.8069,
+          "f1": 0.8259,
+          "predicted_pairs": 23853
+        },
+        {
+          "threshold": 14,
+          "precision": 0.7974,
+          "recall": 0.8253,
+          "f1": 0.8111,
+          "predicted_pairs": 25875
+        },
+        {
+          "threshold": 15,
+          "precision": 0.721,
+          "recall": 0.8438,
+          "f1": 0.7776,
+          "predicted_pairs": 29258
+        },
+        {
+          "threshold": 16,
+          "precision": 0.6149,
+          "recall": 0.8623,
+          "f1": 0.7179,
+          "predicted_pairs": 35055
+        },
+        {
+          "threshold": 17,
+          "precision": 0.4764,
+          "recall": 0.8824,
+          "f1": 0.6187,
+          "predicted_pairs": 46303
+        },
+        {
+          "threshold": 18,
+          "precision": 0.3398,
+          "recall": 0.902,
+          "f1": 0.4937,
+          "predicted_pairs": 66355
+        },
+        {
+          "threshold": 19,
+          "precision": 0.2237,
+          "recall": 0.9179,
+          "f1": 0.3597,
+          "predicted_pairs": 102603
+        },
+        {
+          "threshold": 20,
+          "precision": 0.1427,
+          "recall": 0.937,
+          "f1": 0.2476,
+          "predicted_pairs": 164190
+        },
+        {
+          "threshold": 21,
+          "precision": 0.0905,
+          "recall": 0.9541,
+          "f1": 0.1653,
+          "predicted_pairs": 263537
+        },
+        {
+          "threshold": 22,
+          "precision": 0.0572,
+          "recall": 0.9667,
+          "f1": 0.1081,
+          "predicted_pairs": 422345
+        },
+        {
+          "threshold": 23,
+          "precision": 0.0366,
+          "recall": 0.9763,
+          "f1": 0.0705,
+          "predicted_pairs": 667714
+        },
+        {
+          "threshold": 24,
+          "precision": 0.0242,
+          "recall": 0.9857,
+          "f1": 0.0472,
+          "predicted_pairs": 1018082
+        },
+        {
+          "threshold": 25,
+          "precision": 0.0165,
+          "recall": 0.9918,
+          "f1": 0.0324,
+          "predicted_pairs": 1507230
+        },
+        {
+          "threshold": 26,
+          "precision": 0.0115,
+          "recall": 0.9954,
+          "f1": 0.0228,
+          "predicted_pairs": 2159080
+        },
+        {
+          "threshold": 27,
+          "precision": 0.0083,
+          "recall": 0.997,
+          "f1": 0.0165,
+          "predicted_pairs": 2989738
+        },
+        {
+          "threshold": 28,
+          "precision": 0.0062,
+          "recall": 0.9992,
+          "f1": 0.0124,
+          "predicted_pairs": 3998513
+        },
+        {
+          "threshold": 29,
+          "precision": 0.0048,
+          "recall": 0.9998,
+          "f1": 0.0096,
+          "predicted_pairs": 5169867
+        },
+        {
+          "threshold": 30,
+          "precision": 0.0039,
+          "recall": 0.9998,
+          "f1": 0.0077,
+          "predicted_pairs": 6471920
+        },
+        {
+          "threshold": 31,
+          "precision": 0.0032,
+          "recall": 0.9999,
+          "f1": 0.0063,
+          "predicted_pairs": 7863889
+        },
+        {
+          "threshold": 32,
+          "precision": 0.0027,
+          "recall": 1.0,
+          "f1": 0.0054,
+          "predicted_pairs": 9287497
+        }
+      ],
+      "search": {
+        "images": 6750,
+        "pairs_found": 12872,
+        "brute_force_seconds": 1.41,
+        "bk_tree_seconds": 2.83,
+        "all_pairs": 22777875,
+        "bk_tree_comparisons": 12494245
+      },
+      "seconds": 8.4
+    },
+    "phash": {
+      "threshold": 14,
+      "tuning_f1": 0.8385,
+      "held_out": {
+        "precision": 0.8561,
+        "recall": 0.8091,
+        "f1": 0.8319,
+        "predicted_pairs": 23628
+      },
+      "nearest_accuracy": 0.9456,
+      "per_transformation": {
+        "resize50": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "jpeg25": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "crop10": {
+          "recall": 0.16,
+          "nearest": 0.488
+        },
+        "rotate4": {
+          "recall": 0.828,
+          "nearest": 0.968
+        },
+        "bright25": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "contrast70": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "blur": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "watermark": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "rescale800": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "colourcast": {
+          "recall": 1.0,
+          "nearest": 1.0
+        }
+      },
+      "curve_held_out": [
+        {
+          "threshold": 0,
+          "precision": 0.8044,
+          "recall": 0.4113,
+          "f1": 0.5443,
+          "predicted_pairs": 12782
+        },
+        {
+          "threshold": 1,
+          "precision": 0.8044,
+          "recall": 0.4113,
+          "f1": 0.5443,
+          "predicted_pairs": 12782
+        },
+        {
+          "threshold": 2,
+          "precision": 0.8539,
+          "recall": 0.5842,
+          "f1": 0.6938,
+          "predicted_pairs": 17106
+        },
+        {
+          "threshold": 3,
+          "precision": 0.8539,
+          "recall": 0.5842,
+          "f1": 0.6938,
+          "predicted_pairs": 17106
+        },
+        {
+          "threshold": 4,
+          "precision": 0.8629,
+          "recall": 0.6293,
+          "f1": 0.7278,
+          "predicted_pairs": 18233
+        },
+        {
+          "threshold": 5,
+          "precision": 0.8629,
+          "recall": 0.6293,
+          "f1": 0.7278,
+          "predicted_pairs": 18233
+        },
+        {
+          "threshold": 6,
+          "precision": 0.8692,
+          "recall": 0.6644,
+          "f1": 0.7531,
+          "predicted_pairs": 19111
+        },
+        {
+          "threshold": 7,
+          "precision": 0.8692,
+          "recall": 0.6644,
+          "f1": 0.7531,
+          "predicted_pairs": 19111
+        },
+        {
+          "threshold": 8,
+          "precision": 0.8746,
+          "recall": 0.6976,
+          "f1": 0.7762,
+          "predicted_pairs": 19941
+        },
+        {
+          "threshold": 9,
+          "precision": 0.8746,
+          "recall": 0.6976,
+          "f1": 0.7762,
+          "predicted_pairs": 19941
+        },
+        {
+          "threshold": 10,
+          "precision": 0.88,
+          "recall": 0.7346,
+          "f1": 0.8008,
+          "predicted_pairs": 20871
+        },
+        {
+          "threshold": 11,
+          "precision": 0.88,
+          "recall": 0.7346,
+          "f1": 0.8008,
+          "predicted_pairs": 20871
+        },
+        {
+          "threshold": 12,
+          "precision": 0.8818,
+          "recall": 0.7734,
+          "f1": 0.8241,
+          "predicted_pairs": 21927
+        },
+        {
+          "threshold": 13,
+          "precision": 0.8818,
+          "recall": 0.7734,
+          "f1": 0.8241,
+          "predicted_pairs": 21927
+        },
+        {
+          "threshold": 14,
+          "precision": 0.8561,
+          "recall": 0.8091,
+          "f1": 0.8319,
+          "predicted_pairs": 23628
+        },
+        {
+          "threshold": 15,
+          "precision": 0.8561,
+          "recall": 0.8091,
+          "f1": 0.8319,
+          "predicted_pairs": 23628
+        },
+        {
+          "threshold": 16,
+          "precision": 0.7408,
+          "recall": 0.844,
+          "f1": 0.789,
+          "predicted_pairs": 28481
+        },
+        {
+          "threshold": 17,
+          "precision": 0.7408,
+          "recall": 0.844,
+          "f1": 0.789,
+          "predicted_pairs": 28481
+        },
+        {
+          "threshold": 18,
+          "precision": 0.45,
+          "recall": 0.8737,
+          "f1": 0.594,
+          "predicted_pairs": 48536
+        },
+        {
+          "threshold": 19,
+          "precision": 0.45,
+          "recall": 0.8737,
+          "f1": 0.594,
+          "predicted_pairs": 48536
+        },
+        {
+          "threshold": 20,
+          "precision": 0.18,
+          "recall": 0.9089,
+          "f1": 0.3004,
+          "predicted_pairs": 126266
+        },
+        {
+          "threshold": 21,
+          "precision": 0.18,
+          "recall": 0.9089,
+          "f1": 0.3004,
+          "predicted_pairs": 126266
+        },
+        {
+          "threshold": 22,
+          "precision": 0.0627,
+          "recall": 0.9426,
+          "f1": 0.1176,
+          "predicted_pairs": 375794
+        },
+        {
+          "threshold": 23,
+          "precision": 0.0627,
+          "recall": 0.9426,
+          "f1": 0.1176,
+          "predicted_pairs": 375794
+        },
+        {
+          "threshold": 24,
+          "precision": 0.0233,
+          "recall": 0.9674,
+          "f1": 0.0455,
+          "predicted_pairs": 1037190
+        },
+        {
+          "threshold": 25,
+          "precision": 0.0233,
+          "recall": 0.9674,
+          "f1": 0.0455,
+          "predicted_pairs": 1037190
+        },
+        {
+          "threshold": 26,
+          "precision": 0.0102,
+          "recall": 0.9806,
+          "f1": 0.0202,
+          "predicted_pairs": 2402228
+        },
+        {
+          "threshold": 27,
+          "precision": 0.0102,
+          "recall": 0.9806,
+          "f1": 0.0202,
+          "predicted_pairs": 2402228
+        },
+        {
+          "threshold": 28,
+          "precision": 0.0053,
+          "recall": 0.9888,
+          "f1": 0.0105,
+          "predicted_pairs": 4695743
+        },
+        {
+          "threshold": 29,
+          "precision": 0.0053,
+          "recall": 0.9888,
+          "f1": 0.0105,
+          "predicted_pairs": 4695743
+        },
+        {
+          "threshold": 30,
+          "precision": 0.0032,
+          "recall": 0.9935,
+          "f1": 0.0064,
+          "predicted_pairs": 7750286
+        },
+        {
+          "threshold": 31,
+          "precision": 0.0032,
+          "recall": 0.9935,
+          "f1": 0.0064,
+          "predicted_pairs": 7750286
+        },
+        {
+          "threshold": 32,
+          "precision": 0.0023,
+          "recall": 0.998,
+          "f1": 0.0045,
+          "predicted_pairs": 10956814
+        }
+      ],
+      "curve_tuning": [
+        {
+          "threshold": 0,
+          "precision": 0.8131,
+          "recall": 0.4349,
+          "f1": 0.5667,
+          "predicted_pairs": 13373
+        },
+        {
+          "threshold": 1,
+          "precision": 0.8131,
+          "recall": 0.4349,
+          "f1": 0.5667,
+          "predicted_pairs": 13373
+        },
+        {
+          "threshold": 2,
+          "precision": 0.8552,
+          "recall": 0.5905,
+          "f1": 0.6986,
+          "predicted_pairs": 17262
+        },
+        {
+          "threshold": 3,
+          "precision": 0.8552,
+          "recall": 0.5905,
+          "f1": 0.6986,
+          "predicted_pairs": 17262
+        },
+        {
+          "threshold": 4,
+          "precision": 0.8633,
+          "recall": 0.6313,
+          "f1": 0.7293,
+          "predicted_pairs": 18283
+        },
+        {
+          "threshold": 5,
+          "precision": 0.8633,
+          "recall": 0.6313,
+          "f1": 0.7293,
+          "predicted_pairs": 18283
+        },
+        {
+          "threshold": 6,
+          "precision": 0.8691,
+          "recall": 0.6637,
+          "f1": 0.7526,
+          "predicted_pairs": 19092
+        },
+        {
+          "threshold": 7,
+          "precision": 0.8691,
+          "recall": 0.6637,
+          "f1": 0.7526,
+          "predicted_pairs": 19092
+        },
+        {
+          "threshold": 8,
+          "precision": 0.8752,
+          "recall": 0.7035,
+          "f1": 0.78,
+          "predicted_pairs": 20096
+        },
+        {
+          "threshold": 9,
+          "precision": 0.8752,
+          "recall": 0.7035,
+          "f1": 0.78,
+          "predicted_pairs": 20096
+        },
+        {
+          "threshold": 10,
+          "precision": 0.8804,
+          "recall": 0.7483,
+          "f1": 0.809,
+          "predicted_pairs": 21249
+        },
+        {
+          "threshold": 11,
+          "precision": 0.8804,
+          "recall": 0.7483,
+          "f1": 0.809,
+          "predicted_pairs": 21249
+        },
+        {
+          "threshold": 12,
+          "precision": 0.877,
+          "recall": 0.7865,
+          "f1": 0.8293,
+          "predicted_pairs": 22419
+        },
+        {
+          "threshold": 13,
+          "precision": 0.877,
+          "recall": 0.7865,
+          "f1": 0.8293,
+          "predicted_pairs": 22419
+        },
+        {
+          "threshold": 14,
+          "precision": 0.8563,
+          "recall": 0.8215,
+          "f1": 0.8385,
+          "predicted_pairs": 23984
+        },
+        {
+          "threshold": 15,
+          "precision": 0.8563,
+          "recall": 0.8215,
+          "f1": 0.8385,
+          "predicted_pairs": 23984
+        },
+        {
+          "threshold": 16,
+          "precision": 0.7232,
+          "recall": 0.8584,
+          "f1": 0.785,
+          "predicted_pairs": 29675
+        },
+        {
+          "threshold": 17,
+          "precision": 0.7232,
+          "recall": 0.8584,
+          "f1": 0.785,
+          "predicted_pairs": 29675
+        },
+        {
+          "threshold": 18,
+          "precision": 0.4367,
+          "recall": 0.8985,
+          "f1": 0.5878,
+          "predicted_pairs": 51436
+        },
+        {
+          "threshold": 19,
+          "precision": 0.4367,
+          "recall": 0.8985,
+          "f1": 0.5878,
+          "predicted_pairs": 51436
+        },
+        {
+          "threshold": 20,
+          "precision": 0.1729,
+          "recall": 0.9323,
+          "f1": 0.2917,
+          "predicted_pairs": 134826
+        },
+        {
+          "threshold": 21,
+          "precision": 0.1729,
+          "recall": 0.9323,
+          "f1": 0.2917,
+          "predicted_pairs": 134826
+        },
+        {
+          "threshold": 22,
+          "precision": 0.061,
+          "recall": 0.96,
+          "f1": 0.1148,
+          "predicted_pairs": 393294
+        },
+        {
+          "threshold": 23,
+          "precision": 0.061,
+          "recall": 0.96,
+          "f1": 0.1148,
+          "predicted_pairs": 393294
+        },
+        {
+          "threshold": 24,
+          "precision": 0.0231,
+          "recall": 0.9771,
+          "f1": 0.0451,
+          "predicted_pairs": 1058235
+        },
+        {
+          "threshold": 25,
+          "precision": 0.0231,
+          "recall": 0.9771,
+          "f1": 0.0451,
+          "predicted_pairs": 1058235
+        },
+        {
+          "threshold": 26,
+          "precision": 0.0101,
+          "recall": 0.9908,
+          "f1": 0.02,
+          "predicted_pairs": 2447266
+        },
+        {
+          "threshold": 27,
+          "precision": 0.0101,
+          "recall": 0.9908,
+          "f1": 0.02,
+          "predicted_pairs": 2447266
+        },
+        {
+          "threshold": 28,
+          "precision": 0.0053,
+          "recall": 0.9969,
+          "f1": 0.0105,
+          "predicted_pairs": 4731435
+        },
+        {
+          "threshold": 29,
+          "precision": 0.0053,
+          "recall": 0.9969,
+          "f1": 0.0105,
+          "predicted_pairs": 4731435
+        },
+        {
+          "threshold": 30,
+          "precision": 0.0032,
+          "recall": 0.9987,
+          "f1": 0.0064,
+          "predicted_pairs": 7736813
+        },
+        {
+          "threshold": 31,
+          "precision": 0.0032,
+          "recall": 0.9987,
+          "f1": 0.0064,
+          "predicted_pairs": 7736813
+        },
+        {
+          "threshold": 32,
+          "precision": 0.0023,
+          "recall": 1.0,
+          "f1": 0.0046,
+          "predicted_pairs": 10913582
+        }
+      ],
+      "search": {
+        "images": 6750,
+        "pairs_found": 12362,
+        "brute_force_seconds": 1.39,
+        "bk_tree_seconds": 3.0,
+        "all_pairs": 22777875,
+        "bk_tree_comparisons": 13264108
+      },
+      "seconds": 8.8
+    },
+    "chash": {
+      "threshold": 2,
+      "tuning_f1": 0.3655,
+      "held_out": {
+        "precision": 0.1854,
+        "recall": 0.4726,
+        "f1": 0.2663,
+        "predicted_pairs": 63746
+      },
+      "nearest_accuracy": 0.8416,
+      "per_transformation": {
+        "resize50": {
+          "recall": 0.968,
+          "nearest": 0.996
+        },
+        "jpeg25": {
+          "recall": 0.616,
+          "nearest": 0.876
+        },
+        "crop10": {
+          "recall": 0.34,
+          "nearest": 0.848
+        },
+        "rotate4": {
+          "recall": 0.812,
+          "nearest": 0.976
+        },
+        "bright25": {
+          "recall": 0.816,
+          "nearest": 0.92
+        },
+        "contrast70": {
+          "recall": 0.228,
+          "nearest": 0.528
+        },
+        "blur": {
+          "recall": 0.912,
+          "nearest": 0.988
+        },
+        "watermark": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "rescale800": {
+          "recall": 1.0,
+          "nearest": 1.0
+        },
+        "colourcast": {
+          "recall": 0.076,
+          "nearest": 0.284
+        }
+      },
+      "curve_held_out": [
+        {
+          "threshold": 0,
+          "precision": 0.2075,
+          "recall": 0.2243,
+          "f1": 0.2155,
+          "predicted_pairs": 27026
+        },
+        {
+          "threshold": 1,
+          "precision": 0.2227,
+          "recall": 0.3616,
+          "f1": 0.2756,
+          "predicted_pairs": 40594
+        },
+        {
+          "threshold": 2,
+          "precision": 0.1854,
+          "recall": 0.4726,
+          "f1": 0.2663,
+          "predicted_pairs": 63746
+        },
+        {
+          "threshold": 3,
+          "precision": 0.1493,
+          "recall": 0.5548,
+          "f1": 0.2353,
+          "predicted_pairs": 92887
+        },
+        {
+          "threshold": 4,
+          "precision": 0.115,
+          "recall": 0.6275,
+          "f1": 0.1943,
+          "predicted_pairs": 136472
+        },
+        {
+          "threshold": 5,
+          "precision": 0.0859,
+          "recall": 0.6866,
+          "f1": 0.1526,
+          "predicted_pairs": 199883
+        },
+        {
+          "threshold": 6,
+          "precision": 0.0643,
+          "recall": 0.7373,
+          "f1": 0.1182,
+          "predicted_pairs": 286803
+        },
+        {
+          "threshold": 7,
+          "precision": 0.0472,
+          "recall": 0.7818,
+          "f1": 0.089,
+          "predicted_pairs": 414225
+        },
+        {
+          "threshold": 8,
+          "precision": 0.0348,
+          "recall": 0.8177,
+          "f1": 0.0667,
+          "predicted_pairs": 588131
+        },
+        {
+          "threshold": 9,
+          "precision": 0.0261,
+          "recall": 0.8502,
+          "f1": 0.0506,
+          "predicted_pairs": 815533
+        },
+        {
+          "threshold": 10,
+          "precision": 0.0198,
+          "recall": 0.8776,
+          "f1": 0.0388,
+          "predicted_pairs": 1107106
+        },
+        {
+          "threshold": 11,
+          "precision": 0.0153,
+          "recall": 0.9009,
+          "f1": 0.03,
+          "predicted_pairs": 1475563
+        },
+        {
+          "threshold": 12,
+          "precision": 0.0119,
+          "recall": 0.9177,
+          "f1": 0.0235,
+          "predicted_pairs": 1929288
+        },
+        {
+          "threshold": 13,
+          "precision": 0.0095,
+          "recall": 0.933,
+          "f1": 0.0187,
+          "predicted_pairs": 2463078
+        },
+        {
+          "threshold": 14,
+          "precision": 0.0077,
+          "recall": 0.9487,
+          "f1": 0.0152,
+          "predicted_pairs": 3089085
+        },
+        {
+          "threshold": 15,
+          "precision": 0.0063,
+          "recall": 0.9624,
+          "f1": 0.0125,
+          "predicted_pairs": 3819310
+        },
+        {
+          "threshold": 16,
+          "precision": 0.0053,
+          "recall": 0.9748,
+          "f1": 0.0104,
+          "predicted_pairs": 4639433
+        },
+        {
+          "threshold": 17,
+          "precision": 0.0045,
+          "recall": 0.9831,
+          "f1": 0.0089,
+          "predicted_pairs": 5518288
+        },
+        {
+          "threshold": 18,
+          "precision": 0.0038,
+          "recall": 0.9869,
+          "f1": 0.0077,
+          "predicted_pairs": 6417883
+        },
+        {
+          "threshold": 19,
+          "precision": 0.0034,
+          "recall": 0.9898,
+          "f1": 0.0067,
+          "predicted_pairs": 7314280
+        },
+        {
+          "threshold": 20,
+          "precision": 0.003,
+          "recall": 0.9915,
+          "f1": 0.006,
+          "predicted_pairs": 8210302
+        },
+        {
+          "threshold": 21,
+          "precision": 0.0027,
+          "recall": 0.993,
+          "f1": 0.0055,
+          "predicted_pairs": 9081159
+        },
+        {
+          "threshold": 22,
+          "precision": 0.0025,
+          "recall": 0.9946,
+          "f1": 0.005,
+          "predicted_pairs": 9912374
+        },
+        {
+          "threshold": 23,
+          "precision": 0.0023,
+          "recall": 0.9958,
+          "f1": 0.0046,
+          "predicted_pairs": 10690198
+        },
+        {
+          "threshold": 24,
+          "precision": 0.0022,
+          "recall": 0.9963,
+          "f1": 0.0044,
+          "predicted_pairs": 11415597
+        },
+        {
+          "threshold": 25,
+          "precision": 0.0021,
+          "recall": 0.9965,
+          "f1": 0.0041,
+          "predicted_pairs": 12082509
+        },
+        {
+          "threshold": 26,
+          "precision": 0.002,
+          "recall": 0.9967,
+          "f1": 0.0039,
+          "predicted_pairs": 12676936
+        },
+        {
+          "threshold": 27,
+          "precision": 0.0019,
+          "recall": 0.9984,
+          "f1": 0.0038,
+          "predicted_pairs": 13213152
+        },
+        {
+          "threshold": 28,
+          "precision": 0.0018,
+          "recall": 0.9985,
+          "f1": 0.0036,
+          "predicted_pairs": 13687311
+        },
+        {
+          "threshold": 29,
+          "precision": 0.0018,
+          "recall": 0.9985,
+          "f1": 0.0035,
+          "predicted_pairs": 14104506
+        },
+        {
+          "threshold": 30,
+          "precision": 0.0017,
+          "recall": 0.9992,
+          "f1": 0.0034,
+          "predicted_pairs": 14482028
+        },
+        {
+          "threshold": 31,
+          "precision": 0.0017,
+          "recall": 0.9992,
+          "f1": 0.0034,
+          "predicted_pairs": 14829426
+        },
+        {
+          "threshold": 32,
+          "precision": 0.0017,
+          "recall": 1.0,
+          "f1": 0.0033,
+          "predicted_pairs": 15136219
+        }
+      ],
+      "curve_tuning": [
+        {
+          "threshold": 0,
+          "precision": 0.3341,
+          "recall": 0.1984,
+          "f1": 0.249,
+          "predicted_pairs": 14844
+        },
+        {
+          "threshold": 1,
+          "precision": 0.3602,
+          "recall": 0.333,
+          "f1": 0.3461,
+          "predicted_pairs": 23118
+        },
+        {
+          "threshold": 2,
+          "precision": 0.3075,
+          "recall": 0.4504,
+          "f1": 0.3655,
+          "predicted_pairs": 36616
+        },
+        {
+          "threshold": 3,
+          "precision": 0.2379,
+          "recall": 0.5293,
+          "f1": 0.3282,
+          "predicted_pairs": 55625
+        },
+        {
+          "threshold": 4,
+          "precision": 0.1635,
+          "recall": 0.598,
+          "f1": 0.2568,
+          "predicted_pairs": 91427
+        },
+        {
+          "threshold": 5,
+          "precision": 0.1103,
+          "recall": 0.6544,
+          "f1": 0.1888,
+          "predicted_pairs": 148290
+        },
+        {
+          "threshold": 6,
+          "precision": 0.0748,
+          "recall": 0.7043,
+          "f1": 0.1353,
+          "predicted_pairs": 235264
+        },
+        {
+          "threshold": 7,
+          "precision": 0.0517,
+          "recall": 0.7503,
+          "f1": 0.0968,
+          "predicted_pairs": 362491
+        },
+        {
+          "threshold": 8,
+          "precision": 0.0363,
+          "recall": 0.7939,
+          "f1": 0.0694,
+          "predicted_pairs": 547088
+        },
+        {
+          "threshold": 9,
+          "precision": 0.0263,
+          "recall": 0.8304,
+          "f1": 0.0509,
+          "predicted_pairs": 790766
+        },
+        {
+          "threshold": 10,
+          "precision": 0.0193,
+          "recall": 0.8617,
+          "f1": 0.0377,
+          "predicted_pairs": 1116850
+        },
+        {
+          "threshold": 11,
+          "precision": 0.0144,
+          "recall": 0.8877,
+          "f1": 0.0284,
+          "predicted_pairs": 1536416
+        },
+        {
+          "threshold": 12,
+          "precision": 0.0111,
+          "recall": 0.9121,
+          "f1": 0.0219,
+          "predicted_pairs": 2055546
+        },
+        {
+          "threshold": 13,
+          "precision": 0.0086,
+          "recall": 0.9294,
+          "f1": 0.0171,
+          "predicted_pairs": 2691067
+        },
+        {
+          "threshold": 14,
+          "precision": 0.0069,
+          "recall": 0.9448,
+          "f1": 0.0137,
+          "predicted_pairs": 3427994
+        },
+        {
+          "threshold": 15,
+          "precision": 0.0056,
+          "recall": 0.9585,
+          "f1": 0.0112,
+          "predicted_pairs": 4266862
+        },
+        {
+          "threshold": 16,
+          "precision": 0.0047,
+          "recall": 0.9678,
+          "f1": 0.0093,
+          "predicted_pairs": 5184324
+        },
+        {
+          "threshold": 17,
+          "precision": 0.004,
+          "recall": 0.976,
+          "f1": 0.0079,
+          "predicted_pairs": 6162772
+        },
+        {
+          "threshold": 18,
+          "precision": 0.0034,
+          "recall": 0.9821,
+          "f1": 0.0068,
+          "predicted_pairs": 7181913
+        },
+        {
+          "threshold": 19,
+          "precision": 0.003,
+          "recall": 0.9875,
+          "f1": 0.006,
+          "predicted_pairs": 8205507
+        },
+        {
+          "threshold": 20,
+          "precision": 0.0027,
+          "recall": 0.9915,
+          "f1": 0.0054,
+          "predicted_pairs": 9203368
+        },
+        {
+          "threshold": 21,
+          "precision": 0.0025,
+          "recall": 0.9954,
+          "f1": 0.0049,
+          "predicted_pairs": 10156510
+        },
+        {
+          "threshold": 22,
+          "precision": 0.0023,
+          "recall": 0.997,
+          "f1": 0.0045,
+          "predicted_pairs": 11036955
+        },
+        {
+          "threshold": 23,
+          "precision": 0.0021,
+          "recall": 0.9974,
+          "f1": 0.0042,
+          "predicted_pairs": 11839866
+        },
+        {
+          "threshold": 24,
+          "precision": 0.002,
+          "recall": 0.9975,
+          "f1": 0.004,
+          "predicted_pairs": 12570553
+        },
+        {
+          "threshold": 25,
+          "precision": 0.0019,
+          "recall": 0.9983,
+          "f1": 0.0038,
+          "predicted_pairs": 13219985
+        },
+        {
+          "threshold": 26,
+          "precision": 0.0018,
+          "recall": 0.9985,
+          "f1": 0.0036,
+          "predicted_pairs": 13785180
+        },
+        {
+          "threshold": 27,
+          "precision": 0.0018,
+          "recall": 0.9992,
+          "f1": 0.0035,
+          "predicted_pairs": 14272336
+        },
+        {
+          "threshold": 28,
+          "precision": 0.0017,
+          "recall": 0.9998,
+          "f1": 0.0034,
+          "predicted_pairs": 14686351
+        },
+        {
+          "threshold": 29,
+          "precision": 0.0017,
+          "recall": 0.9998,
+          "f1": 0.0033,
+          "predicted_pairs": 15040510
+        },
+        {
+          "threshold": 30,
+          "precision": 0.0016,
+          "recall": 0.9999,
+          "f1": 0.0033,
+          "predicted_pairs": 15335173
+        },
+        {
+          "threshold": 31,
+          "precision": 0.0016,
+          "recall": 1.0,
+          "f1": 0.0032,
+          "predicted_pairs": 15587836
+        },
+        {
+          "threshold": 32,
+          "precision": 0.0016,
+          "recall": 1.0,
+          "f1": 0.0032,
+          "predicted_pairs": 15804291
+        }
+      ],
+      "search": {
+        "images": 6750,
+        "pairs_found": 65311,
+        "brute_force_seconds": 1.57,
+        "bk_tree_seconds": 0.15,
+        "all_pairs": 22777875,
+        "bk_tree_comparisons": 344739
+      },
+      "seconds": 3.1
+    }
+  },
+  "combined": {
+    "phash+chash": {
+      "rule": "phash <= 14 and chash <= 22",
+      "thresholds": {
+        "phash": 14,
+        "chash": 22
+      },
+      "tuning_f1": 0.8407,
+      "held_out": {
+        "precision": 0.8705,
+        "recall": 0.8046,
+        "f1": 0.8362,
+        "predicted_pairs": 23107
+      }
+    },
+    "phash+dhash": {
+      "rule": "phash <= 18 and dhash <= 17",
+      "thresholds": {
+        "phash": 18,
+        "dhash": 17
+      },
+      "tuning_f1": 0.8637,
+      "held_out": {
+        "precision": 0.8759,
+        "recall": 0.8283,
+        "f1": 0.8514,
+        "predicted_pairs": 23640
+      }
+    }
+  }
+}

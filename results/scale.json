@@ -1,0 +1,32 @@
+[
+  {
+    "images": 2000,
+    "radius": 10,
+    "pairs": 0,
+    "bk_tree_seconds": 0.37,
+    "numpy_scan_seconds": 0.11,
+    "bk_tree_comparisons": 1645827,
+    "all_pairs": 1999000,
+    "speedup": 0.3
+  },
+  {
+    "images": 5000,
+    "radius": 10,
+    "pairs": 2,
+    "bk_tree_seconds": 2.15,
+    "numpy_scan_seconds": 0.67,
+    "bk_tree_comparisons": 9871135,
+    "all_pairs": 12497500,
+    "speedup": 0.31
+  },
+  {
+    "images": 10000,
+    "radius": 10,
+    "pairs": 1,
+    "bk_tree_seconds": 9.01,
+    "numpy_scan_seconds": 2.58,
+    "bk_tree_comparisons": 38392947,
+    "all_pairs": 49995000,
+    "speedup": 0.29
+  }
+]
